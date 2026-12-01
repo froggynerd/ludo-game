@@ -1,2 +1,2 @@
 # ludo-game
-Gra Chińczyk w C
+Gra w C - chińczyk
